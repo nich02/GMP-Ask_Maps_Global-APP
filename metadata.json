@@ -1,0 +1,6 @@
+{
+  "name": "AskMaps AI",
+  "description": "Conversational geospatial concierge powered by Gemini with Grounding with Google Maps and the Places UI Kit.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
