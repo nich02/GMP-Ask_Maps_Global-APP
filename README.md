@@ -70,19 +70,19 @@ GMP-Ask_Maps_Global-APP-main/
 ---
 
 ### 1. Main Workspace — Map Canvas & Concierge Panel
-![GMP Ask Maps Main Workspace](docs/screenshots/01-main-workspace.png)
+![GMP Ask Maps Main Workspace]
 *Interactive map canvas paired with the `TopNavbar`, `LiveContextBar`, and `ConciergePanel`.*
 
 ### 2. Anchor Picker & Live Weather Context
-![Anchor Picker and Live Context](docs/screenshots/02-anchor-and-context.png)
+![Anchor Picker and Live Context]
 *Selecting a global anchor location via `AnchorPicker` with live weather context updates.*
 
 ### 3. Recommendation Cards & Place Details Drawer
-![Recommendation Cards and Place Details](docs/screenshots/03-recommendations-and-drawer.png)
+![Recommendation Cards and Place Details]
 *Structured `RecommendationCard` results linked to `PlaceDetailsCompactWidget` and `PlaceDetailsDrawer`.*
 
 ### 4. Setup Modal
-![Setup Modal](docs/screenshots/04-setup-modal.png)
+![Setup Modal]
 *Guided configuration dialog (`SetupModal`) when environment keys or API setup are required.*
 
 ---
